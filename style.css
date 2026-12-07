@@ -27,7 +27,6 @@ body {
 
 :root {
     --bg: #000000;
-    --panel: #050507;
 
     --text: rgba(255, 255, 255, 0.52);
     --muted: rgba(255, 255, 255, 0.32);
@@ -69,8 +68,12 @@ main {
    NAVBAR
 ========================= */
 
+header {
+    padding: 12px 20px 0;
+}
+
 header nav {
-    max-width: 780px;
+    max-width: 740px;
     margin: 0 auto;
 
     display: flex;
@@ -79,11 +82,12 @@ header nav {
 
     padding: 20px 24px;
 
-    border-bottom: 1px solid var(--border);
-    background: var(--panel);
+    border-radius: 12px;
+    transition: border-color 0.2s ease;
+}
 
-    position: sticky;
-    top: 0;
+header nav:hover {
+    border-color: rgba(183, 155, 225, 0.25);
 }
 
 nav .nav-name {
@@ -126,6 +130,7 @@ h3 {
    SURFACE SYSTEM (CORE)
 ========================= */
 
+header nav,
 .summary,
 .entry-card,
 .education-card,
@@ -299,7 +304,7 @@ details[open] .entry-caret {
 }
 
 details[open] .entry-content {
-    max-height: 500px;
+    max-height: 1000px;
     opacity: 1;
     padding: 0 10px 12px;
 }
@@ -312,7 +317,7 @@ details[open] .entry-content {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
-    margin-top: 8px;;
+    margin-top: 8px;
 }
 
 .entry-tags span {
@@ -410,9 +415,6 @@ details[open] .entry-content {
 ========================= */
 
 #contact {
-    position: static;
-    bottom: 0;
-    left: 0;
     width: 100%;
 
     display: flex;
@@ -421,11 +423,10 @@ details[open] .entry-content {
     gap: 28px;
 
     padding: 12px 20px;
+    border-radius: 12px;
 
     border-top: 1px solid rgba(183, 155, 225, 0.10);
     background: rgba(5, 5, 10, 0.85);
-
-    z-index: 100;
 }
 
 #contact a {
