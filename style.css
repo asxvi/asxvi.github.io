@@ -250,6 +250,14 @@ header nav,
     white-space: nowrap;
 }
 
+/* on narrow screens the date takes its own line under the title */
+@media (max-width: 600px) {
+    .entry-top {
+        flex-direction: column;
+        gap: 2px;
+    }
+}
+
 .entry-caret {
     flex-shrink: 0;
     color: var(--secondary);
@@ -291,22 +299,24 @@ details[open] .entry-caret {
     transform: rotate(180deg);
 }
 
-/* collapsible content, only present in the dropdown variant */
+/* collapsible content, only present in the dropdown variant.
+   The open and close animation lives in the script in index.html. */
 .entry-content {
     color: var(--muted);
-    padding: 0 10px;
-
-    max-height: 0;
-    overflow: hidden;
-    opacity: 0;
-
-    transition: max-height 0.3s ease, opacity 0.2s ease, padding 0.25s ease;
+    padding: 0 10px 12px;
 }
 
-details[open] .entry-content {
-    max-height: 1000px;
-    opacity: 1;
-    padding: 0 10px 12px;
+@media (prefers-reduced-motion: reduce) {
+    .entry-caret {
+        transition: none;
+    }
+}
+
+.entry-content p {
+    max-width: 72ch;
+    padding-left: 2ch;
+    text-indent: -2ch;
+    text-wrap: pretty;
 }
 
 .entry-content p + p {

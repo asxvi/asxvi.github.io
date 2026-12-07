@@ -16,8 +16,7 @@
         <ul>
             <li><a href="#summary">about</a></li>
             <li><a href="#contact">contact</a></li>
-            <!-- <a href="mailto:ast23307@gmail.com" class="contact-link">Contact</a> -->
-            <!-- <a href="">Notes</a> -->
+            <!-- <a href="">Notes</a>       #TODO -->
         </ul>
     </nav>
 </header>
@@ -181,43 +180,39 @@
             </a>
         </div>
     </div>
-
-    <div class="entry-card">
-        <div class="entry-summary">
-            <img src="assets/uisr.svg" class="entry-logo" alt="uisr">
-            <div class="entry-body">
-                <div class="entry-top">
-                    <span class="entry-title">Software Engineering Volunteer </span>
-                    <span class="entry-date">April 2024 – August 2024</span>
-                </div>
-                <div class="entry-sub">University of Illinois System (UIC, UIUC, UIS)</div>
-            </div>
-            <a class="entry-link" href="https://uillinois.edu/about" target="_blank" title="Visit site" onclick="event.stopPropagation()">
-                <img src="assets/link.svg" alt="Website">
-            </a>
-        </div>
-    </div>
-
-    <div class="entry-card">
-        <div class="entry-summary">
-            <img src="assets/ec2.png" class="entry-logo" alt="Encore">
-            <div class="entry-body">
-                <div class="entry-top">
-                    <span class="entry-title">Data &amp; Analytics Intern</span>
-                    <span class="entry-date">May 2024 – Aug 2024</span>
-                </div>
-                <div class="entry-sub">Encore</div>
-            </div>
-            <a class="entry-link" href="https://www.encoreglobal.com/about/" target="_blank" title="Visit site" onclick="event.stopPropagation()">
-                <img src="assets/link.svg" alt="Website">
-            </a>
-        </div>
-    </div>
 </section>
 
 <!-- Projects -->
 <section id="projects">
     <h2>Projects</h2>
+    
+    <div class="entry-card has-dropdown no-logo">
+        <details>
+            <summary class="entry-summary">
+                <div class="entry-body">
+                    <div class="entry-top">
+                        <span class="entry-title">The Generation Gap: AI Text Detection Across Model Generations</span>
+                    </div>
+                    <div class="entry-sub">Python · NLP · ML Research</div>
+                </div>
+                <a class="entry-link" href="https://github.com/asxvi/the-generation-gap" target="_blank" title="View on GitHub" onclick="event.stopPropagation()">
+                    <img src="assets/github.svg" alt="GitHub">
+                </a>
+                <span class="entry-caret" aria-hidden="true">▾</span>
+            </summary>
+            <div class="entry-content">
+                <p>> Studied whether AI text detectors transfer across generators, training Naive Bayes, logistic regression, a TF-IDF MLP, and a fine tuned RoBERTa on one generator and testing on 17 others, from GPT-2 (2019) to GPT-6.1 Terra (2026) plus 11 RAID generators from 5 vendors.</p>
+                <p>> Found that transfer follows the generation paradigm (completion vs chat) more than release year or vendor. RoBERTa with enough data closes most of the gap other than for GPT-2.</p>
+                <div class="entry-tags">
+                    <span>Python</span>
+                    <span>RoBERTa</span>
+                    <span>TF-IDF</span>
+                    <span>Text Classification</span>
+                    <span>NLP</span>
+                </div>
+            </div>
+        </details>
+    </div>
 
     <div class="entry-card has-dropdown no-logo">
         <details>
@@ -243,34 +238,6 @@
                     <span>pprof</span>
                     <span>Fuzz Testing</span>
                     <span>Storage Engines</span>
-                </div>
-            </div>
-        </details>
-    </div>
-
-    <div class="entry-card has-dropdown no-logo">
-        <details>
-            <summary class="entry-summary">
-                <div class="entry-body">
-                    <div class="entry-top">
-                        <span class="entry-title">The Generation Gap: AI Text Detection Across Model Generations</span>
-                    </div>
-                    <div class="entry-sub">Python · NLP · ML Research</div>
-                </div>
-                <a class="entry-link" href="https://github.com/asxvi/the-generation-gap" target="_blank" title="View on GitHub" onclick="event.stopPropagation()">
-                    <img src="assets/github.svg" alt="GitHub">
-                </a>
-                <span class="entry-caret" aria-hidden="true">▾</span>
-            </summary>
-            <div class="entry-content">
-                <p>> Studied whether AI text detectors transfer across generators, training Naive Bayes, logistic regression, a TF-IDF MLP, and a fine tuned RoBERTa on one generator and testing on 17 others, from GPT-2 (2019) to GPT-6.1 Terra (2026) plus 11 RAID generators from 5 vendors.</p>
-                <p>> Found that transfer follows the generation paradigm (completion vs chat) more than release year or vendor. RoBERTa with enough data closes most of the gap other than for GPT-2.</p>
-                <div class="entry-tags">
-                    <span>Python</span>
-                    <span>RoBERTa</span>
-                    <span>TF-IDF</span>
-                    <span>Text Classification</span>
-                    <span>NLP</span>
                 </div>
             </div>
         </details>
@@ -332,89 +299,6 @@
             </div>
         </details>
     </div>
-
-    <div class="entry-card has-dropdown no-logo">
-        <details>
-            <summary class="entry-summary">
-                <div class="entry-body">
-                    <div class="entry-top">
-                        <span class="entry-title">CScout: Local AI Study Assistant</span>
-                    </div>
-                    <div class="entry-sub">Python · RAG · Retrieval</div>
-                </div>
-                <a class="entry-link" href="https://github.com/asxvi/cscout" target="_blank" title="Private repo" onclick="event.stopPropagation()">
-                    <img src="assets/github.svg" alt="Private repository">
-                </a>
-                <span class="entry-caret" aria-hidden="true">▾</span>
-            </summary>
-            <div class="entry-content">
-                <p>> Developed a local AI study assistant that ingests course documents into a persistent, hybrid-retrieval index combining lexical BM25 and semantic ranking.</p>
-                <p>> Grounds and cites LLM responses directly in a student's own course materials.</p>
-                <div class="entry-tags">
-                    <span>Python</span>
-                    <span>RAG</span>
-                    <span>BM25</span>
-                    <span>Embeddings</span>
-                    <span>LLMs</span>
-                </div>
-            </div>
-        </details>
-    </div>
-
-    <div class="entry-card has-dropdown no-logo">
-        <details>
-            <summary class="entry-summary">
-                <div class="entry-body">
-                    <div class="entry-top">
-                        <span class="entry-title">griddy: Distributed Power Grid Simulator</span>
-                    </div>
-                    <div class="entry-sub">C++ · Embedded · Arduino</div>
-                </div>
-                <a class="entry-link" href="https://github.com/asxvi/griddy" target="_blank" title="View on GitHub" onclick="event.stopPropagation()">
-                    <img src="assets/github.svg" alt="GitHub">
-                </a>
-                <span class="entry-caret" aria-hidden="true">▾</span>
-            </summary>
-            <div class="entry-content">
-                <p>> Created a 3-node distributed electrical/power grid simulator using Arduino Uno R3 boards communicating over serial.</p>
-                <p>> Implemented load balancing and shedding logic, simulated random grid events, and built an end-user hardware interface.</p>
-                <div class="entry-tags">
-                    <span>C++</span>
-                    <span>Arduino</span>
-                    <span>Embedded Systems</span>
-                    <span>Serial Communication</span>
-                </div>
-            </div>
-        </details>
-    </div>
-
-    <div class="entry-card has-dropdown no-logo">
-        <details>
-            <summary class="entry-summary">
-                <div class="entry-body">
-                    <div class="entry-top">
-                        <span class="entry-title">goFind: Concurrent Directory Overview CLI</span>
-                    </div>
-                    <div class="entry-sub">Go · CLI · Concurrency</div>
-                </div>
-                <a class="entry-link" href="https://github.com/asxvi/GoFind" target="_blank" title="View on GitHub" onclick="event.stopPropagation()">
-                    <img src="assets/github.svg" alt="GitHub">
-                </a>
-                <span class="entry-caret" aria-hidden="true">▾</span>
-            </summary>
-            <div class="entry-content">
-                <p>> Built a standard-library Go and Cobra CLI utility for quickly surfacing an overview of unfamiliar directories.</p>
-                <p>> Used concurrent goroutines, channels, and semaphores to reduce search time without sacrificing memory.</p>
-                <div class="entry-tags">
-                    <span>Go</span>
-                    <span>Cobra</span>
-                    <span>Goroutines</span>
-                    <span>Concurrency</span>
-                </div>
-            </div>
-        </details>
-    </div>
-
 </section>
 
 <!-- Open Source -->
@@ -452,6 +336,22 @@
             </a>
         </div>
     </div>
+
+    <div class="entry-card no-logo">
+        <div class="entry-summary">
+            <div class="entry-body">
+                <span class="entry-title">CinderX</span>
+                <div class="entry-tags">
+                    <span>Python</span>
+                    <span>Compilers</span>
+                    <span>Type Systems</span>
+                </div>
+            </div>
+            <a class="entry-link" href="https://github.com/facebookincubator/cinderx/pull/156" target="_blank" title="View pull request">
+                <img src="assets/github.svg" alt="GitHub">
+            </a>
+        </div>
+    </div>
 </section>
 
 <section id="education">
@@ -470,9 +370,9 @@
             </div>
 
             <div class="edu-coursework">
-                Relevant Coursework: Systems Programming, Database Systems,
+                Systems Programming, Database Systems,
                 Distributed Systems, Computer Architecture, Machine Learning,
-                Data Mining, Networking, Algorithms, Advanced Data Structures
+                Data Mining, Statistics, Algorithms, Advanced Data Structures
             </div>
 
             <div class="edu-activities">
@@ -501,6 +401,43 @@
 </section>
 
 </main>
+
+<script>
+// smooth open/close for dropdown cards. Snaps open/close otherwise
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+document.querySelectorAll('.entry-card details').forEach(details => {
+    const summary = details.querySelector('summary');
+    const content = details.querySelector('.entry-content');
+    let animation = null;
+    let fade = null;
+    let closing = false;
+
+    summary.addEventListener('click', event => {
+        if (reduceMotion.matches) return; 
+        event.preventDefault(); 
+
+        const from = details.offsetHeight;
+        const fromOpacity = details.open ? getComputedStyle(content).opacity : 0;
+        animation?.cancel();
+        fade?.cancel();
+        closing = details.open && !closing;
+
+        details.open = true;                // content must be shown to measure it
+        const to = closing ? summary.offsetHeight : details.offsetHeight;
+
+        const timing = { duration: 300, easing: 'ease' };
+        animation = details.animate({ height: [`${from}px`, `${to}px`] }, timing);
+        fade = content.animate({ opacity: [fromOpacity, closing ? 0 : 1] }, timing);
+
+        animation.onfinish = () => {
+            if (closing) details.open = false;
+            animation = null;
+            closing = false;
+        };
+    });
+});
+</script>
 
 </body>
 </html>
